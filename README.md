@@ -251,6 +251,8 @@ Built to help individuals and teams **do more high-quality work with less fricti
 
 - [Session](https://www.stayinsession.com) – Focus timer with planning prompts and daily structure for consistent execution.
 
+- [YayPomo](https://yaypomo.com) – Local focus workspace with ambient scenes, a Pomodoro timer, lo-fi music, optional Spotify, tasks, and session history.
+
 ### Ambient Focus
 
 - [Brain.fm](https://www.brain.fm) – Science-inspired audio designed to support focus, relaxation, and deep work states.
