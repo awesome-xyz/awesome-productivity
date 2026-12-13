@@ -247,6 +247,10 @@ Built to help individuals and teams **do more high-quality work with less fricti
 
 - [Focus To-Do](https://www.focustodo.cn) – Pomodoro timer plus task management for structured sessions and tracking.
 
+- [NotchNook Pro](https://notchnook.pro/) – macOS workspace with a focus timer, to-dos, and calendar access at the top of the screen.
+
+- [NotchNook for Windows](https://notchnook.win/) – Windows desktop panel for focus timers, notes, to-dos, and media controls.
+
 - [Pomofocus](https://pomofocus.io) – Simple web-based Pomodoro timer with task list and history.
 
 - [Session](https://www.stayinsession.com) – Focus timer with planning prompts and daily structure for consistent execution.
@@ -254,6 +258,8 @@ Built to help individuals and teams **do more high-quality work with less fricti
 ### Ambient Focus
 
 - [Brain.fm](https://www.brain.fm) – Science-inspired audio designed to support focus, relaxation, and deep work states.
+
+- [Lo-Rain](https://lorain.app/) – Ambient rain, snow, and a changing sky for the Mac desktop, with optional music.
 
 - [Noisli](https://www.noisli.com) – Ambient noise mixer for focus and calm with custom sound combinations.
 
@@ -288,6 +294,8 @@ Built to help individuals and teams **do more high-quality work with less fricti
 - [Pipedream](https://pipedream.com) – Developer-friendly integrations and workflows with code steps and event-driven automation.
 
 - [Raycast](https://www.raycast.com) – macOS launcher with extensions, automations, snippets, and fast command workflows.
+
+- [Magic Dock](https://magicdock.app/) – macOS Dock replacement with switchable workspaces for apps, folders, links, and widgets.
 
 - [Alfred](https://www.alfredapp.com) – macOS productivity launcher with workflows, clipboard history, and automation.
 
