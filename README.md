@@ -298,6 +298,7 @@ Built to help individuals and teams **do more high-quality work with less fricti
 - [Shortcuts](https://www.apple.com/ios/shortcuts) – Apple automation for iOS/macOS to chain actions across apps and services.
 
 - [Tasker](https://tasker.joaoapps.com) – Advanced Android automation for triggers, actions, device control, and routines.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, inbox triage, booking, and CRM workflow automation with human oversight.
 
 ---
 
