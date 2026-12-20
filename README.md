@@ -319,6 +319,8 @@ Built to help individuals and teams **do more high-quality work with less fricti
 
 - [Otter](https://otter.ai) – Meeting transcription and summaries for capturing decisions and action items quickly.
 
+- [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
+
 ---
 
 ## Documents & Writing
