@@ -351,6 +351,8 @@ Built to help individuals and teams **do more high-quality work with less fricti
 
 - [Tandem](https://tandem.chat) – Always-on collaboration for remote teams with lightweight presence and quick calls.
 
+- [Standup Tools](https://standup.tools/) – Shared speaker queue and optional task views for teams running live standups and retrospectives.
+
 ---
 
 ## File Storage & Sync
