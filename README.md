@@ -95,6 +95,8 @@ Built to help individuals and teams **do more high-quality work with less fricti
 
 - [Superlist](https://www.superlist.com) – Modern task lists designed for personal and team workflows with clean UI and speed.
 
+- [Pin](https://sonnik73.github.io/Pin/) – Offline Android and Windows planner for personal tasks and habits, with recurring reminders, a focus timer, and Markdown export.
+
 ### Team Tasking
 
 - [Asana](https://asana.com) – Team work management with tasks, timelines, goals, approvals, and structured workflows.
