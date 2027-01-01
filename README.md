@@ -136,6 +136,7 @@ Built to help individuals and teams **do more high-quality work with less fricti
 - [FigJam](https://www.figma.com/figjam) – Lightweight collaborative whiteboard for brainstorming, flows, and team workshops.
 
 ---
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Notes & Knowledge
 
